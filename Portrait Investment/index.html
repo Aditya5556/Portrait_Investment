@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portrait Investments</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===== Reset & Base ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: #FFFFFF;
+      color: #0B1C36;
+      line-height: 1.6;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    /* ===== Typography ===== */
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      color: #0B1C36;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: #C6A75E;
+      margin-bottom: 2rem;
+    }
+    p {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    /* ===== Info Box ===== */
+    .info-box {
+      border: 1px solid #C6A75E;
+      border-radius: 8px;
+      padding: 20px;
+      max-width: 500px;
+      margin: 0 auto 30px;
+      background-color: #FDFDFD;
+    }
+
+    /* ===== Form ===== */
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 12px 14px;
+      margin-bottom: 15px;
+      border: 1px solid #E5E5E5;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-family: 'Lato', sans-serif;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #0B1C36;
+      color: #FFFFFF;
+      font-size: 1rem;
+      font-family: 'Lato', sans-serif;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #C6A75E;
+      color: #0B1C36;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo / Brand -->
+  <h1>Portrait Investments</h1>
+  <h2>Global Heritage &amp; Consumer Portfolio</h2>
+
+  <!-- Info Section -->
+  <div class="info-box">
+    <p><strong>$35M</strong> curated portfolio</p>
+    <p><strong>$9M</strong> entry secures 25%</p>
+    <p>Target: <strong>$13–15M</strong> in 24 months</p>
+  </div>
+
+  <!-- Tagline -->
+  <p>Exclusive, timed allocations. Invitation-only.</p>
+
+  <!-- Contact Form -->
+  <form>
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <button type="submit">Request Access</button>
+  </form>
+</body>
+</html>
